@@ -1,0 +1,335 @@
+[
+{
+    "nome": "JavaScript",
+    "descrição": "JavaScript é uma linguagem de programação que adiciona interatividade a páginas web, permitindo criar conteúdo dinâmico, controlar mídias e animar elementos.",
+    "ano": 1995,
+    "link": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript"
+},
+{
+    "nome": "Python",
+    "descrição": "Python é uma linguagem de programação de alto nível conhecida por sua sintaxe clara e legibilidade, amplamente utilizada em desenvolvimento web, ciência de dados, automação e inteligência artificial.",
+    "ano": 1991,
+    "link": "https://docs.python.org/pt-br/3.14/"
+},
+{
+    "nome": "Java",
+    "descrição": "Java é uma linguagem de programação orientada a objetos, de propósito geral, conhecida por sua portabilidade ('escreva uma vez, rode em qualquer lugar'). É amplamente usada em aplicações empresariais, desenvolvimento Android e sistemas de grande escala.",
+    "ano": 1995,
+    "link": "https://docs.oracle.com/en/java/"
+},
+{
+    "nome": "C#",
+    "descrição": "Desenvolvida pela Microsoft, C# (C Sharp) é uma linguagem moderna, orientada a objetos e usada principalmente com o framework .NET para criar aplicações web, jogos (com a engine Unity) e software para Windows.",
+    "ano": 2000,
+    "link": "https://docs.microsoft.com/pt-br/dotnet/csharp/"
+},
+{
+    "nome": "PHP",
+    "descrição": "PHP é uma linguagem de script do lado do servidor projetada especialmente para o desenvolvimento web. É usada para criar páginas dinâmicas e interativas, sendo a base de sistemas como WordPress e Laravel.",
+    "ano": 1994,
+    "link": "https://www.php.net/manual/pt_BR/"
+},
+{
+    "nome": "TypeScript",
+    "descrição": "Criado pela Microsoft, TypeScript é um superconjunto do JavaScript que adiciona tipagem estática opcional. Ele ajuda a construir aplicações JavaScript de grande escala com mais segurança e robustez, compilando para JavaScript puro.",
+    "ano": 2012,
+    "link": "https://www.typescriptlang.org/docs/"
+},
+{
+    "nome": "SQL",
+    "descrição": "SQL (Structured Query Language) é uma linguagem de domínio específico usada para gerenciar e consultar dados em bancos de dados relacionais. É fundamental para qualquer aplicação que precise armazenar e recuperar informações de forma estruturada.",
+    "ano": 1974,
+    "link": "https://www.w3schools.com/sql/"
+},
+{
+  "nome": "Go",
+  "descrição": "Linguagem de programação compilada, desenvolvida pelo Google, focada em simplicidade, eficiência e concorrência.",
+  "ano": "2009",
+  "link": "https://go.dev/",
+  "tags": [
+    "linguagem de programação",
+    "backend",
+    "concorrência",
+    "sistemas"
+  ]
+},
+{
+  "nome": "Rust",
+  "descrição": "Linguagem de programação que se concentra em segurança, desempenho e concorrência, especialmente para sistemas de baixo nível.",
+  "ano": "2012",
+  "link": "https://www.rust-lang.org/",
+  "tags": [
+    "linguagem de programação",
+    "performance",
+    "segurança de memória",
+    "sistemas operacionais"
+  ]
+},
+{
+  "nome": "Kotlin",
+  "descrição": "Linguagem de programação estaticamente tipada que roda na JVM e é totalmente interoperável com Java. É a linguagem preferida para desenvolvimento Android.",
+  "ano": "2011",
+  "link": "https://kotlinlang.org/",
+  "tags": [
+    "linguagem de programação",
+    "android",
+    "jvm",
+    "backend",
+    "multiplataforma"
+  ]
+},
+{
+  "nome": "Vue.js",
+  "descrição": "Framework progressivo para a construção de interfaces de usuário, conhecido por sua simplicidade e facilidade de integração.",
+  "ano": "2014",
+  "link": "https://vuejs.org/",
+  "tags": [
+    "framework",
+    "frontend",
+    "interface de usuário",
+    "mvvm"
+  ]
+},
+{
+  "nome": "Next.js",
+  "descrição": "Framework React full-stack que permite renderização do lado do servidor (SSR), geração de site estático (SSG) e roteamento de API.",
+  "ano": "2016",
+  "link": "https://nextjs.org/",
+  "tags": [
+    "framework",
+    "frontend",
+    "serverless",
+    "ssr",
+    "full-stack"
+  ]
+},
+{
+  "nome": "Svelte",
+  "descrição": "Compilador de componentes que converte código declarativo em JavaScript imperativo, minimizando a sobrecarga de runtime no navegador.",
+  "ano": "2016",
+  "link": "https://svelte.dev/",
+  "tags": [
+    "framework",
+    "frontend",
+    "compilador",
+    "performance"
+  ]
+},
+{
+  "nome": "NestJS",
+  "descrição": "Framework progressivo para construir aplicações eficientes e escaláveis do lado do servidor, baseado em Node.js e TypeScript.",
+  "ano": "2017",
+  "link": "https://nestjs.com/",
+  "tags": [
+    "framework",
+    "backend",
+    "node.js",
+    "typescript",
+    "arquitetura modular"
+  ]
+},
+{
+  "nome": "Kubernetes (K8s)",
+  "descrição": "Sistema open-source para automatizar a implantação, dimensionamento e gestão de aplicações conteinerizadas.",
+  "ano": "2014",
+  "link": "https://kubernetes.io/",
+  "tags": [
+    "orquestração de containers",
+    "devops",
+    "cloud native",
+    "infraestrutura"
+  ]
+},
+{
+  "nome": "Docker",
+  "descrição": "Plataforma para desenvolver, enviar e executar aplicações dentro de containers leves e portáteis.",
+  "ano": "2013",
+  "link": "https://www.docker.com/",
+  "tags": [
+    "containerização",
+    "devops",
+    "ferramenta",
+    "virtualização leve"
+  ]
+},
+{
+  "nome": "Terraform",
+  "descrição": "Ferramenta de Infraestrutura como Código (IaC) que permite provisionar e gerenciar recursos de infraestrutura de forma declarativa.",
+  "ano": "2014",
+  "link": "https://www.terraform.io/",
+  "tags": [
+    "devops",
+    "iac",
+    "infraestrutura",
+    "cloud"
+  ]
+},
+{
+  "nome": "Ansible",
+  "descrição": "Motor de automação de TI de código aberto que simplifica o gerenciamento de configuração e implantação de software.",
+  "ano": "2012",
+  "link": "https://www.ansible.com/",
+  "tags": [
+    "automação",
+    "configuração",
+    "devops",
+    "orquestração"
+  ]
+},
+{
+  "nome": "PostgreSQL",
+  "descrição": "Sistema de gerenciamento de banco de dados relacional de código aberto, conhecido por sua robustez e conformidade com padrões.",
+  "ano": "1996",
+  "link": "https://www.postgresql.org/",
+  "tags": [
+    "banco de dados",
+    "sql",
+    "relacional",
+    "open source"
+  ]
+},
+{
+  "nome": "MongoDB",
+  "descrição": "Banco de dados NoSQL orientado a documentos, projetado para escalabilidade e desenvolvimento ágil.",
+  "ano": "2009",
+  "link": "https://www.mongodb.com/",
+  "tags": [
+    "banco de dados",
+    "nosql",
+    "documentos",
+    "escalabilidade"
+  ]
+},
+{
+  "nome": "Redis",
+  "descrição": "Armazenamento de estrutura de dados em memória, frequentemente usado como cache, broker de mensagens e banco de dados NoSQL.",
+  "ano": "2009",
+  "link": "https://redis.io/",
+  "tags": [
+    "banco de dados",
+    "cache",
+    "in-memory",
+    "estrutura de dados"
+  ]
+},
+{
+  "nome": "GraphQL",
+  "descrição": "Linguagem de consulta de dados para APIs, oferecendo uma forma mais eficiente para o cliente solicitar exatamente os dados necessários.",
+  "ano": "2015",
+  "link": "https://graphql.org/",
+  "tags": [
+    "api",
+    "linguagem de consulta",
+    "backend",
+    "otimização de dados"
+  ]
+},
+{
+  "nome": "gRPC",
+  "descrição": "Framework de chamada de procedimento remoto (RPC) de alto desempenho, desenvolvido pelo Google, que utiliza HTTP/2 e Buffers de Protocolo.",
+  "ano": "2015",
+  "link": "https://grpc.io/",
+  "tags": [
+    "protocolo",
+    "microserviços",
+    "performance",
+    "comunicação"
+  ]
+},
+{
+  "nome": "Apache Kafka",
+  "descrição": "Plataforma distribuída de streaming de eventos capaz de lidar com trilhões de eventos por dia, usada para pipelines de dados em tempo real.",
+  "ano": "2011",
+  "link": "https://kafka.apache.org/",
+  "tags": [
+    "streaming de dados",
+    "big data",
+    "mensageria",
+    "event-driven"
+  ]
+},
+{
+  "nome": "RabbitMQ",
+  "descrição": "Software de broker de mensagens que implementa o Advanced Message Queuing Protocol (AMQP) e é usado para sistemas distribuídos.",
+  "ano": "2007",
+  "link": "https://www.rabbitmq.com/",
+  "tags": [
+    "mensageria",
+    "broker",
+    "assíncrono",
+    "backend"
+  ]
+},
+{
+  "nome": "Swift",
+  "descrição": "Linguagem de programação multiparadigma desenvolvida pela Apple para o desenvolvimento de aplicativos iOS, macOS, watchOS e tvOS.",
+  "ano": "2014",
+  "link": "https://www.swift.org/",
+  "tags": [
+    "linguagem de programação",
+    "ios",
+    "mobile",
+    "apple"
+  ]
+},
+{
+  "nome": "Flutter",
+  "descrição": "Kit de ferramentas de UI do Google para construir aplicativos nativos e compilados para celular, web e desktop a partir de uma única base de código (usando Dart).",
+  "ano": "2017",
+  "link": "https://flutter.dev/",
+  "tags": [
+    "mobile",
+    "framework",
+    "multiplataforma",
+    "ui toolkit"
+  ]
+},
+{
+  "nome": "Tailwind CSS",
+  "descrição": "Framework CSS utilitário-first que fornece classes de baixo nível para construir designs customizados diretamente no markup.",
+  "ano": "2017",
+  "link": "https://tailwindcss.com/",
+  "tags": [
+    "framework",
+    "css",
+    "frontend",
+    "design system"
+  ]
+},
+{
+  "nome": "Prometheus",
+  "descrição": "Sistema de monitoramento e alerta de código aberto construído para o ambiente de containers e microserviços.",
+  "ano": "2012",
+  "link": "https://prometheus.io/",
+  "tags": [
+    "monitoramento",
+    "devops",
+    "cloud native",
+    "métricas"
+  ]
+},
+{
+  "nome": "Elasticsearch",
+  "descrição": "Motor de busca e análise distribuído e altamente escalável, frequentemente usado para logs, métricas e busca de texto completo.",
+  "ano": "2010",
+  "link": "https://www.elastic.co/elasticsearch/",
+  "tags": [
+    "banco de dados",
+    "motor de busca",
+    "analytics",
+    "nosql"
+  ]
+},
+{
+  "nome": "Koa.js",
+  "descrição": "Framework web minimalista para Node.js, desenvolvido pela equipe do Express, usando funções assíncronas para melhor controle de erros.",
+  "ano": "2013",
+  "link": "https://koajs.com/",
+  "tags": [
+    "framework",
+    "backend",
+    "node.js",
+    "middleware"
+  ]
+}
+]
